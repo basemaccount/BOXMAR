@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rail Freight | Boxmar Global Logistics</title>
+  <meta name="description" content="Boxmar Railway - international rail combined transport solutions connecting major trade corridors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+  .svc-intro { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:start; }
+  .svc-intro-text p { color:#4b5563; line-height:1.8; margin-bottom:1rem; }
+  .svc-advantages { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:2rem; }
+  .svc-adv-card { background:#ffffff; border:1px solid #e5e7eb; border-radius:1rem; padding:1.5rem; box-shadow:0 2px 12px rgba(0,0,0,0.04); transition:box-shadow 0.3s,transform 0.3s; }
+  .svc-adv-card:hover { box-shadow:0 8px 32px rgba(0,0,0,0.10); transform:translateY(-3px); }
+  .svc-adv-card .promise-icon { width:44px; height:44px; background:linear-gradient(135deg,#10b981,#059669); border-radius:0.75rem; display:flex; align-items:center; justify-content:center; margin-bottom:1rem; }
+  .svc-adv-card .promise-icon svg { width:22px; height:22px; stroke:white; fill:none; stroke-width:2; }
+  .svc-adv-card h4 { font-size:1rem; font-weight:700; color:#0a1628; margin-bottom:0.4rem; }
+  .svc-adv-card p { font-size:0.875rem; color:#6b7280; line-height:1.6; }
+  .svc-info-panel { background:linear-gradient(145deg,#0a1628,#0f2340); border-radius:1.25rem; padding:2.5rem; color:#ffffff; }
+  .svc-info-panel h3 { color:#34d399; font-size:1.1rem; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:1.5rem; }
+  .svc-tag-grid { display:flex; flex-wrap:wrap; gap:0.6rem; }
+  .svc-tag { background:rgba(20,184,166,0.15); color:#6ee7b7; border:1px solid rgba(20,184,166,0.25); border-radius:2rem; padding:0.35rem 0.85rem; font-size:0.82rem; font-weight:600; }
+  .svc-stat-strip { background:linear-gradient(135deg,#0a1628,#0f2340); padding:4rem 0; }
+  .svc-stat-strip .stat-num { font-size:2.5rem; font-weight:800; color:#34d399; font-family:'Outfit',sans-serif; }
+  .svc-stat-strip .stat-lbl { font-size:0.875rem; color:rgba(255,255,255,0.6); margin-top:0.4rem; }
+  .stats-row { display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; text-align:center; }
+  .svc-process { padding:5rem 0; background:#f8fafc; }
+  .svc-process-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; margin-top:3rem; position:relative; }
+  .svc-process-steps::before { content:''; position:absolute; top:2.25rem; left:10%; right:10%; height:2px; background:linear-gradient(90deg,#34d399,#059669); opacity:0.3; }
+  .process-step { text-align:center; }
+  .process-step .step-num { width:50px; height:50px; background:linear-gradient(135deg,#10b981,#059669); color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.1rem; margin:0 auto 1rem; box-shadow:0 4px 16px rgba(20,184,166,0.3); }
+  .process-step h4 { font-size:0.95rem; font-weight:700; color:#0a1628; margin-bottom:0.5rem; }
+  .process-step p { font-size:0.82rem; color:#6b7280; line-height:1.6; }
+  .chem-specs { width:100%; border-collapse:collapse; margin-top:1rem; }
+  .chem-specs th { background:rgba(20,184,166,0.15); color:#6ee7b7; padding:0.65rem 1rem; text-align:left; font-size:0.82rem; font-weight:700; letter-spacing:0.04em; }
+  .chem-specs td { padding:0.65rem 1rem; font-size:0.85rem; color:rgba(255,255,255,0.75); border-top:1px solid rgba(255,255,255,0.06); }
+  .chem-specs tr:hover td { background:rgba(255,255,255,0.03); }
+  @media(max-width:900px) { .svc-intro,.svc-advantages,.stats-row,.svc-process-steps { grid-template-columns:1fr 1fr; } }
+  @media(max-width:600px) { .svc-intro,.svc-advantages,.stats-row,.svc-process-steps { grid-template-columns:1fr; } .svc-process-steps::before { display:none; } }
+.svc-adv-card .promise-icon svg { width:22px!important; height:22px!important; stroke:white!important; fill:none!important; stroke-width:2!important; stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+</head>
+<body>
+
+    <nav class="navbar scrolled">
+      <div class="container"><a href="../index.html" class="nav-logo"><img src="../assets/logo-transparent.png" alt="Boxmar Global Logistics" class="nav-logo-img"></a>
+        <div class="nav-links"><a href="../index.html" data-i18n="nav.home">Home</a><a href="../about.html" data-i18n="nav.about">About</a>
+          <div class="nav-dropdown"><a href="#" class="nav-dropdown-toggle active" data-i18n="nav.services">Services</a>
+            <div class="nav-dropdown-menu"><a href="road.html" data-i18n="svc.road"> Road Transport</a><a href="sea.html" data-i18n="svc.sea"> Sea Freight</a><a href="air.html" data-i18n="svc.air"> Air Freight</a><a href="rail.html" class="active" data-i18n="svc.rail"> Rail Freight</a><a href="chemical.html" data-i18n="svc.chemical"> Chemical Freight</a><a href="food.html" data-i18n="svc.food"> Food Freight</a></div>
+          </div><a href="../index.html#quote" data-i18n="nav.quote">Get Quote</a><a href="../tracking.html" data-i18n="nav.tracking">Tracking</a><a href="../contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <div class="lang-switch"><button class="lang-btn active" data-lang="en">EN</button><button class="lang-btn" data-lang="tr">TR</button></div>
+          <a href="../index.html#quote" class="nav-cta" data-i18n="nav.cta">Get Quote</a>
+        </div>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+    <div class="mobile-menu"><a href="../index.html" data-i18n="nav.home">Home</a><a href="../about.html" data-i18n="nav.about">About</a><a href="road.html" data-i18n="svc.road">Road Transport</a><a href="sea.html" data-i18n="svc.sea">Sea Freight</a><a href="air.html" data-i18n="svc.air">Air Freight</a><a href="rail.html" data-i18n="svc.rail">Rail Freight</a><a href="chemical.html" data-i18n="svc.chemical">Chemical Freight</a><a href="food.html" data-i18n="svc.food">Food Freight</a><a href="../index.html#quote">Quote</a><a href="../tracking.html" data-i18n="nav.tracking">Tracking</a><a href="../contact.html" data-i18n="nav.contact">Contact</a></div>
+  <section class="page-hero theme-rail">
+    <div class="hero-theme-glow" style="background:radial-gradient(circle at 75% 50%,rgba(239,68,68,0.2),transparent 60%)"></div>
+    <div class="hero-track-lines"></div>
+    <svg class="page-hero-icon" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M9 17l-2 4M15 17l2 4M9 3v8M15 3v8"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg>
+    <div class="hero-bg-pattern"></div>
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html" data-i18n="nav.home">Home</a><span class="sep">/</span><a href="../index.html#services" data-i18n="nav.services">Services</a><span class="sep">/</span><span data-i18n="svc.rail">Rail Freight</span></div>
+      <h1 data-i18n="svc.rail">Rail Freight</h1>
+      <p style="color:rgba(255,255,255,0.7);max-width:600px;margin-top:1rem;font-size:1.1rem" data-i18n="rail.hero.desc">International rail combined transport connecting Turkey, Europe, Central Asia and China via the Belt & Road corridors.</p>
+    </div>
+  </section>
+
+  <section class="section" style="background:#f8fafc">
+    <div class="container">
+      <div class="svc-intro reveal">
+        <div class="svc-intro-text">
+          <div class="section-label" data-i18n="rail.label">Boxmar Railway</div>
+          <h2 class="section-title" data-i18n="rail.title">International Rail Combined Transport</h2>
+          <p data-i18n="rail.p1">Boxmar strives to be the premier service supplier in international rail combined transport. Our rail freight services offer a cost-effective and environmentally friendly alternative for long-distance cargo movement.</p>
+          <p data-i18n="rail.p2">Connecting major trade corridors between Turkey, Central Asia, and Europe via the Belt & Road Initiative, our rail solutions combine reliability with sustainability.</p>
+          <div class="svc-advantages">
+            <div class="svc-adv-card"><div class="promise-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 19.94c.97.03 1.99.06 3.18.06 3.67 0 8.25-.75 13-6V8z"/><path d="M2 21s.5-4 6-7"/></svg></div><h4 data-i18n="rail.adv1.t">Eco-Friendly</h4><p data-i18n="rail.adv1.d">Lower carbon footprint vs road and air transport.</p></div>
+            <div class="svc-adv-card"><div class="promise-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><h4 data-i18n="rail.adv2.t">Cost-Effective</h4><p data-i18n="rail.adv2.d">Competitive rates for long-distance heavy shipments.</p></div>
+            <div class="svc-adv-card"><div class="promise-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div><h4 data-i18n="rail.adv3.t">High Capacity</h4><p data-i18n="rail.adv3.d">Large volume handling for bulk and container cargo.</p></div>
+            <div class="svc-adv-card"><div class="promise-icon"><svg viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 012 2v7M11 18H8a2 2 0 01-2-2V9"/></svg></div><h4 data-i18n="rail.adv4.t">Multimodal</h4><p data-i18n="rail.adv4.d">Seamless integration with road and sea transport.</p></div>
+          </div>
+        </div>
+        <div class="svc-info-panel reveal reveal-delay-2">
+          <h3 data-i18n="rail.corr.title">Key Corridors</h3>
+          <div class="svc-tag-grid">
+            <span class="svc-tag">Turkey → Europe</span><span class="svc-tag">Turkey → Central Asia</span><span class="svc-tag">Turkey → China (BRI)</span><span class="svc-tag">Istanbul → Warsaw</span><span class="svc-tag">Mersin → Almaty</span><span class="svc-tag">Intermodal Solutions</span><span class="svc-tag">Container Transport</span><span class="svc-tag">Bulk Cargo</span>
+          </div>
+          <div style="margin-top:2rem;border-top:1px solid rgba(255,255,255,0.1);padding-top:2rem">
+            <h3 data-i18n="rail.svc.title">Services Include</h3>
+            <div class="svc-tag-grid"><span class="svc-tag">Block Trains</span><span class="svc-tag">Container Trains</span><span class="svc-tag">Flat Wagon</span><span class="svc-tag">Customs Transit</span><span class="svc-tag">TIR + Rail Combo</span><span class="svc-tag">Door-to-Door</span></div>
+          </div>
+          <div style="margin-top:2rem;border-top:1px solid rgba(255,255,255,0.1);padding-top:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+            <div><div style="color:#34d399;font-size:1.75rem;font-weight:800">60%</div><div style="color:rgba(255,255,255,0.6);font-size:0.85rem" data-i18n="rail.stat1">Lower CO₂ vs road</div></div>
+            <div><div style="color:#34d399;font-size:1.75rem;font-weight:800">18d</div><div style="color:rgba(255,255,255,0.6);font-size:0.85rem" data-i18n="rail.stat2">Turkey to China transit</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc-stat-strip reveal">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:2.5rem"><div class="section-label" style="color:#34d399">Boxmar Rail Performance</div><h2 style="color:#ffffff;font-size:2rem;font-weight:800">Connecting Continents by Rail</h2></div>
+      <div class="stats-row">
+        <div><div class="stat-num">18d</div><div class="stat-lbl">TR → China Transit</div></div>
+        <div><div class="stat-num">60%</div><div class="stat-lbl">Lower Carbon Emissions</div></div>
+        <div><div class="stat-num">3</div><div class="stat-lbl">Continental Rail Routes</div></div>
+        <div><div class="stat-num">24/7</div><div class="stat-lbl">Cargo Monitoring</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc-process reveal">
+    <div class="container">
+      <div style="text-align:center"><div class="section-label">Green Logistics</div><h2 class="section-title">How Rail Freight Works</h2></div>
+      <div class="svc-process-steps">
+        <div class="process-step"><div class="step-num">1</div><h4>Route Planning</h4><p>We select the optimal rail corridor based on origin, destination, and cargo type.</p></div>
+        <div class="process-step"><div class="step-num">2</div><h4>Container Loading</h4><p>Cargo is containerized and loaded at the origin terminal with full documentation.</p></div>
+        <div class="process-step"><div class="step-num">3</div><h4>Border Crossings</h4><p>We handle all customs formalities and border transitions across multiple countries.</p></div>
+        <div class="process-step"><div class="step-num">4</div><h4>Final Delivery</h4><p>Containers are de-stuffed at destination or transferred to road for last-mile delivery.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container reveal">
+      <h2>Ready to Ship by Rail?</h2>
+      <p style="color:rgba(255,255,255,0.7)">Get competitive rail freight rates for your cargo across Turkey, Europe and Asia.</p>
+      <a href="../index.html#quote" class="btn btn-primary" style="margin-top:var(--space-lg)">Request a Quote</a>
+      <div class="cta-phone">Or Call <a href="tel:+908508405381" style="color:#facc15">+90 850 840 53 81</a></div>
+    </div>
+  </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about"><a href="../index.html" class="nav-logo" style="margin-bottom:var(--space-md)"><img src="../assets/logo-transparent.png" alt="Boxmar" class="nav-logo-img"></a>
+            <p>25+ years of logistics excellence.</p>
+            <div class="footer-social">
+              <a href="#" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            </div>
+          </div>
+          <div><h4 data-i18n="footer.services">Services</h4><ul class="footer-links"><li><a href="road.html" data-i18n="svc.road">Road</a></li><li><a href="sea.html" data-i18n="svc.sea">Sea</a></li><li><a href="air.html" data-i18n="svc.air">Air</a></li><li><a href="rail.html" data-i18n="svc.rail">Rail</a></li><li><a href="chemical.html" data-i18n="svc.chemical">Chemical</a></li><li><a href="food.html" data-i18n="svc.food">Food</a></li></ul></div>
+          <div><h4 data-i18n="footer.company">Company</h4><ul class="footer-links"><li><a href="../about.html" data-i18n="nav.about">About</a></li><li><a href="../contact.html" data-i18n="nav.contact">Contact</a></li><li><a href="../tracking.html" data-i18n="nav.tracking">Tracking</a></li></ul></div>
+          <div><h4 data-i18n="footer.contact">Contact Info</h4><div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><div><a href="tel:+908508405381">+90 850 840 53 81</a></div></div></div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 Boxmar Global Logistics.</span><span><a href="#">Privacy</a> · <a href="#">Terms</a></span></div>
+      </div>
+    </footer>
+    <a href="https://wa.me/908508405381" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+    <script src="../js/main.js"></script>
+    <button class="scroll-top" aria-label="Scroll to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+<!-- ══ Enhancement Block ══ -->
+<style>
+  /* ── Hero background ── */
+  .page-hero {
+    background: linear-gradient(135deg, #0a1628 0%, #1a0808 40%, #200c0c 60%, #0a1628 100%) !important;
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 60% 30%, #ef444422 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .page-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0; right: 0;
+    height: 70px;
+    background: #f8fafc;
+    clip-path: ellipse(55% 100% at 50% 100%);
+  }
+  .page-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem) !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  
+  /* ── Floating accent particles ── */
+  .hero-particle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.12;
+    animation: floatParticle 8s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes floatParticle {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(180deg); }
+  }
+
+  /* ── Enhanced advantage cards ── */
+  .svc-adv-card {
+    transition: box-shadow 0.35s ease, transform 0.35s ease, border-color 0.35s ease !important;
+    border: 1.5px solid #e5e7eb !important;
+    cursor: default;
+  }
+  .svc-adv-card:hover {
+    box-shadow: 0 16px 48px rgba(16,185,129,0.12), 0 4px 16px rgba(0,0,0,0.08) !important;
+    transform: translateY(-6px) !important;
+    border-color: #ef444455 !important;
+  }
+  .svc-adv-card:hover .promise-icon {
+    box-shadow: 0 0 0 8px #ef444422;
+    transform: scale(1.08);
+    transition: box-shadow 0.3s, transform 0.3s;
+  }
+  .promise-icon { transition: box-shadow 0.3s, transform 0.3s; }
+
+  /* ── Animated stat numbers ── */
+  .stat-num {
+    display: inline-block;
+    transition: opacity 0.3s;
+  }
+
+  /* ── "Why Us" highlight strip ── */
+  .why-us-strip {
+    background: linear-gradient(135deg, #ef444418, #ef444408);
+    border-top: 3px solid #ef4444;
+    padding: 3rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .why-us-strip::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, #ef444422, transparent 70%);
+    pointer-events: none;
+  }
+  .why-us-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    text-align: center;
+  }
+  .why-us-item { padding: 1.5rem; }
+  .why-us-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 0.75rem;
+    display: block;
+    filter: drop-shadow(0 4px 8px #ef444444);
+  }
+  .why-us-item strong {
+    display: block;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0a1628;
+    margin-bottom: 0.4rem;
+  }
+  .why-us-item span {
+    font-size: 0.875rem;
+    color: #6b7280;
+    line-height: 1.6;
+  }
+
+  /* ── Animated stat counter ── */
+  @keyframes countUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .stat-num.animated { animation: countUp 0.6s ease forwards; }
+
+  /* ── Process step enhancements ── */
+  .process-step {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 1.25rem;
+    padding: 2rem 1.5rem;
+    transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+  }
+  .process-step:hover {
+    box-shadow: 0 12px 40px rgba(16,185,129,0.12);
+    transform: translateY(-4px);
+    border-color: #ef444444;
+  }
+  .process-step .step-num {
+    box-shadow: 0 6px 20px #ef444444 !important;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .process-step:hover .step-num {
+    transform: scale(1.15) !important;
+    box-shadow: 0 8px 28px #ef444466 !important;
+  }
+
+  /* ── Stats banner enhanced ── */
+  .svc-stat-strip {
+    position: relative;
+    overflow: hidden;
+  }
+  .svc-stat-strip::before {
+    content: '';
+    position: absolute;
+    top: -100px; left: 50%;
+    transform: translateX(-50%);
+    width: 600px; height: 300px;
+    background: radial-gradient(circle, #ef444418, transparent 70%);
+    pointer-events: none;
+  }
+  .stats-row > div {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    transition: background 0.3s;
+  }
+  .stats-row > div:hover {
+    background: rgba(255,255,255,0.05);
+  }
+  .stat-num { font-size: 2.8rem !important; }
+
+  /* ── Responsive ── */
+  @media (max-width: 768px) {
+    .why-us-grid { grid-template-columns: 1fr 1fr; }
+    .page-hero h1 { font-size: 2.2rem !important; }
+  }
+  @media (max-width: 480px) {
+    .why-us-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── CTA section enhancement ── */
+  .cta-section {
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 280px; height: 280px;
+    background: radial-gradient(circle, #ef444420, transparent 70%);
+    pointer-events: none;
+  }
+  .cta-section::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 280px; height: 280px;
+    background: radial-gradient(circle, #ef444415, transparent 70%);
+    pointer-events: none;
+  }
+  .cta-section .btn-primary {
+    background: linear-gradient(135deg, #ef4444, #ef4444bb) !important;
+    border: none !important;
+    box-shadow: 0 8px 32px #ef444444 !important;
+    transition: transform 0.3s, box-shadow 0.3s !important;
+    font-size: 1.05rem !important;
+    padding: 1rem 2.5rem !important;
+  }
+  .cta-section .btn-primary:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 16px 48px #ef444455 !important;
+  }
+
+  /* ── Section label enhancement ── */
+  .section-label::before {
+    background: #ef4444 !important;
+  }
+  
+  /* ── Info panel enhancement ── */
+  .svc-info-panel {
+    background: linear-gradient(160deg, #0f2340 0%, #0a1628 60%, #071020 100%) !important;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25), inset 0 1px 0 rgba(255,255,255,0.06) !important;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+  }
+
+  /* ── Breadcrumb accent ── */
+  .breadcrumb .sep { color: #ef4444; }
+  .breadcrumb a:hover { color: #ef4444; }
+</style>
+
+<script>
+// ── Animated counters for stats strip ────────────────────────────────────────
+(function() {
+  function animateCounter(el) {
+    const raw = el.textContent.trim();
+    const numMatch = raw.match(/[d,.]+/);
+    if (!numMatch) return;
+    const numStr = numMatch[0].replace(/,/g,'');
+    const num = parseFloat(numStr);
+    if (isNaN(num) || num > 100000) return;
+    const suffix = raw.replace(numMatch[0], '');
+    const prefix = raw.slice(0, raw.indexOf(numMatch[0]));
+    const duration = 1800;
+    const steps = 50;
+    const stepMs = duration / steps;
+    let current = 0;
+    const isFloat = numStr.includes('.');
+    const decimalPlaces = isFloat ? (numStr.split('.')[1]||'').length : 0;
+    el.textContent = prefix + '0' + suffix;
+    const timer = setInterval(() => {
+      current += num / steps;
+      if (current >= num) { current = num; clearInterval(timer); }
+      el.textContent = prefix + (isFloat ? current.toFixed(decimalPlaces) : Math.floor(current).toLocaleString()) + suffix;
+    }, stepMs);
+    el.classList.add('animated');
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.stat-num').forEach(animateCounter);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.svc-stat-strip').forEach(el => observer.observe(el));
+  });
+})();
+
+// ── Reveal animations for process steps ─────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  const steps = document.querySelectorAll('.process-step');
+  steps.forEach((step, i) => {
+    step.style.opacity = '0';
+    step.style.transform = 'translateY(32px)';
+    step.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    setTimeout(() => {
+      const io = new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) {
+          setTimeout(() => {
+            step.style.opacity = '1';
+            step.style.transform = 'translateY(0)';
+          }, i * 120);
+          io.disconnect();
+        }
+      }, { threshold: 0.2 });
+      io.observe(step);
+    }, 100);
+  });
+
+  // Add floating hero particles
+  const hero = document.querySelector('.page-hero');
+  if (hero) {
+    const accent = '#ef4444';
+    for (let i = 0; i < 5; i++) {
+      const p = document.createElement('div');
+      p.className = 'hero-particle';
+      const size = 40 + Math.random() * 120;
+      p.style.cssText = [
+        'width:' + size + 'px',
+        'height:' + size + 'px',
+        'background:' + accent,
+        'left:' + (5 + Math.random() * 90) + '%',
+        'top:' + (5 + Math.random() * 80) + '%',
+        'animation-delay:' + (Math.random() * 4) + 's',
+        'animation-duration:' + (6 + Math.random() * 6) + 's',
+      ].join(';');
+      hero.appendChild(p);
+    }
+  }
+});
+</script>
+<!-- ══ End Enhancement Block ══ -->
+</body>
+</html>

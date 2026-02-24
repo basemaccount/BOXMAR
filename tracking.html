@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipment Tracking | Boxmar Global Logistics</title>
+    <meta name="description" content="Track your shipment in real-time with Boxmar Global Logistics tracking portal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/logo-transparent.png" alt="Boxmar Global Logistics" class="nav-logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="index.html" data-i18n="nav.home">Home</a><a href="about.html" data-i18n="nav.about">About</a>
+                <div class="nav-dropdown"><a href="#" class="nav-dropdown-toggle" data-i18n="nav.services">Services</a>
+                    <div class="nav-dropdown-menu"><a href="services/road.html" data-i18n="svc.road">Road</a><a
+                            href="services/sea.html" data-i18n="svc.sea">Sea</a><a href="services/air.html"
+                            data-i18n="svc.air">Air</a><a href="services/rail.html" data-i18n="svc.rail">Rail</a><a
+                            href="services/chemical.html" data-i18n="svc.chemical">Chemical</a><a
+                            href="services/food.html" data-i18n="svc.food">Food</a></div>
+                </div>
+                <a href="index.html#quote" data-i18n="nav.quote">Get Quote</a><a href="tracking.html" class="active"
+                    data-i18n="nav.tracking">Tracking</a><a href="contact.html" data-i18n="nav.contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <div class="lang-switch"><button class="lang-btn active" data-lang="en">EN</button><button
+                        class="lang-btn" data-lang="tr">TR</button></div>
+                <a href="index.html#quote" class="nav-cta" data-i18n="nav.cta">Get Quote</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <div class="mobile-menu"><a href="index.html" data-i18n="nav.home">Home</a><a href="about.html"
+            data-i18n="nav.about">About</a><a href="index.html#quote">Quote</a><a href="tracking.html"
+            data-i18n="nav.tracking">Tracking</a><a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </div>
+
+    <section class="page-hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span class="sep">/</span><span
+                    data-i18n="nav.tracking">Tracking</span></div>
+            <h1 data-i18n="tracking.title">Shipment Tracking</h1>
+            <p style="color:rgba(255,255,255,0.65);max-width:600px;margin-top:var(--space-md)">Track your cargo in
+                real-time. <span data-i18n="tracking.desc">Enter your tracking number below</span>.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center reveal">
+                <h2 class="section-title">Track Your Shipment</h2>
+                <p class="section-subtitle" style="margin:0 auto var(--space-2xl)">Enter your tracking number or try our
+                    demo: <strong style="color:var(--teal-500)">BX-2026-TR-4821</strong></p>
+                <div class="tracking-input-group">
+                    <input type="text" class="form-control" placeholder="Enter tracking number..."
+                        value="BX-2026-TR-4821" id="trackingInput">
+                    <button class="btn btn-primary tracking-btn" data-i18n="tracking.btn">Track Now</button>
+                </div>
+            </div>
+
+            <div class="tracking-timeline reveal" id="trackingResult" style="display:none">
+                <h3 style="margin-bottom:var(--space-2xl);text-align:center">Shipment: <span
+                        style="color:var(--teal-500)" id="trackingCode">BX-2026-TR-4821</span></h3>
+
+                <!-- Info Cards -->
+                <div class="grid grid-3" style="margin-bottom:var(--space-3xl);gap:var(--space-md)">
+                    <div
+                        style="background:var(--gray-50);padding:var(--space-lg);border-radius:var(--radius-md);text-align:center">
+                        <div style="font-size:0.8rem;color:var(--gray-500);margin-bottom:4px">Origin</div>
+                        <div style="font-weight:700">İstanbul, TR</div>
+                    </div>
+                    <div
+                        style="background:var(--gray-50);padding:var(--space-lg);border-radius:var(--radius-md);text-align:center">
+                        <div style="font-size:0.8rem;color:var(--gray-500);margin-bottom:4px">Destination</div>
+                        <div style="font-weight:700">Hamburg, DE</div>
+                    </div>
+                    <div
+                        style="background:var(--gray-50);padding:var(--space-lg);border-radius:var(--radius-md);text-align:center">
+                        <div style="font-size:0.8rem;color:var(--gray-500);margin-bottom:4px">ETA</div>
+                        <div style="font-weight:700;color:var(--teal-500)">Feb 28, 2026</div>
+                    </div>
+                </div>
+
+                <!-- Status Timeline -->
+                <div class="tracking-step completed">
+                    <div class="tracking-dot"></div>
+                    <div>
+                        <div style="font-weight:600">Order Received</div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">Feb 18, 2026 · 09:15 · İstanbul, Turkey
+                        </div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">Shipment documents processed and verified
+                        </div>
+                    </div>
+                </div>
+                <div class="tracking-step completed">
+                    <div class="tracking-dot"></div>
+                    <div>
+                        <div style="font-weight:600">Picked Up</div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">Feb 19, 2026 · 14:30 · Tuzla Chemical Zone,
+                            İstanbul</div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">ISO Tank loaded · Temp: 22°C · Weight:
+                            24,000 kg</div>
+                    </div>
+                </div>
+                <div class="tracking-step completed">
+                    <div class="tracking-dot"></div>
+                    <div>
+                        <div style="font-weight:600">Customs Cleared</div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">Feb 20, 2026 · 11:00 · Ambarlı Port,
+                            İstanbul</div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">Export customs clearance completed</div>
+                    </div>
+                </div>
+                <div class="tracking-step active">
+                    <div class="tracking-dot"></div>
+                    <div>
+                        <div style="font-weight:600">In Transit - Sea Freight</div>
+                        <div style="font-size:0.85rem;color:var(--gray-500)">Feb 21, 2026 · Currently in Mediterranean
+                            Sea</div>
+                        <div style="font-size:0.85rem;color:var(--teal-500)">Vessel: MSC ADRIANA · Temp: 21°C · Status:
+                            On Schedule</div>
+                    </div>
+                </div>
+                <div class="tracking-step">
+                    <div class="tracking-dot">○</div>
+                    <div>
+                        <div style="font-weight:600;color:var(--gray-400)">Arrival at Port</div>
+                        <div style="font-size:0.85rem;color:var(--gray-400)">Expected: Feb 26, 2026 · Hamburg Port,
+                            Germany</div>
+                    </div>
+                </div>
+                <div class="tracking-step">
+                    <div class="tracking-dot">○</div>
+                    <div>
+                        <div style="font-weight:600;color:var(--gray-400)">Delivered</div>
+                        <div style="font-size:0.85rem;color:var(--gray-400)">Expected: Feb 28, 2026 · Final destination
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tank Info -->
+                <div
+                    style="margin-top:var(--space-3xl);background:linear-gradient(135deg,var(--navy-800),var(--navy-700));border-radius:var(--radius-lg);padding:var(--space-2xl);color:var(--white)">
+                    <h4 style="color:var(--teal-400);margin-bottom:var(--space-lg)">Tank Container Monitoring</h4>
+                    <div class="grid grid-4" style="gap:var(--space-md)">
+                        <div>
+                            <div style="font-size:0.8rem;opacity:0.6">Temperature</div>
+                            <div style="font-size:1.3rem;font-weight:700;color:var(--teal-400)">21°C</div>
+                        </div>
+                        <div>
+                            <div style="font-size:0.8rem;opacity:0.6">Pressure</div>
+                            <div style="font-size:1.3rem;font-weight:700;color:var(--teal-400)">1.2 bar</div>
+                        </div>
+                        <div>
+                            <div style="font-size:0.8rem;opacity:0.6">Tank Type</div>
+                            <div style="font-size:1.3rem;font-weight:700">ISO Tank 26K</div>
+                        </div>
+                        <div>
+                            <div style="font-size:0.8rem;opacity:0.6">Product</div>
+                            <div style="font-size:1.3rem;font-weight:700">Chemical</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container reveal">
+            <h2>Need Help With Tracking?</h2>
+            <p style="color:rgba(255,255,255,0.7)">Contact our team for real-time updates on your shipment.</p>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:var(--space-lg)">Contact Us</a>
+            <div class="cta-phone">Or Call <a href="tel:+908508405381" style="color:var(--gold-400)">+90 850 840 53
+                    81</a></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about"><a href="index.html" class="nav-logo" style="margin-bottom:var(--space-md)">
+                        <img src="assets/logo-transparent.png" alt="Boxmar Global Logistics" class="nav-logo-img">
+                    </a>
+                    <p>25+ years of logistics excellence.</p>
+                    <div class="footer-social"><a href="#" title="LinkedIn" aria-label="LinkedIn"><svg
+                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg></a><a href="#" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg></a><a href="#" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                            </svg></a><a href="#" title="X / Twitter" aria-label="X / Twitter"><svg viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.26 5.632 5.904-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 data-i18n="footer.services">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services/road.html" data-i18n="svc.road">Road</a></li>
+                        <li><a href="services/sea.html" data-i18n="svc.sea">Sea</a></li>
+                        <li><a href="services/air.html" data-i18n="svc.air">Air</a></li>
+                        <li><a href="services/rail.html" data-i18n="svc.rail">Rail</a></li>
+                        <li><a href="services/chemical.html" data-i18n="svc.chemical">Chemical</a></li>
+                        <li><a href="services/food.html" data-i18n="svc.food">Food</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer.company">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                        <li><a href="tracking.html" data-i18n="nav.tracking">Tracking</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                        </svg>
+                        <div><a href="tel:+908508405381">+90 850 840 53 81</a></div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <div><a href="mailto:info@boxmar.com.tr">info@boxmar.com.tr</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 Boxmar Global Logistics.</span><span><a href="#">Privacy</a> · <a
+                        href="#">Terms</a></span></div>
+        </div>
+    </footer>
+    <a href="https://wa.me/908508405381" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Tracking page specific logic
+        document.querySelector('.tracking-btn').addEventListener('click', function () {
+            const input = document.getElementById('trackingInput').value.trim();
+            const result = document.getElementById('trackingResult');
+            const code = document.getElementById('trackingCode');
+            if (input) {
+                code.textContent = input;
+                result.style.display = 'block';
+                result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                // Animate steps
+                const steps = result.querySelectorAll('.tracking-step');
+                steps.forEach((s, i) => {
+                    s.style.opacity = '0'; s.style.transform = 'translateX(-20px)';
+                    setTimeout(() => { s.style.transition = 'all 0.5s ease'; s.style.opacity = '1'; s.style.transform = 'translateX(0)'; }, i * 200);
+                });
+            }
+        });
+    </script>
+    <button class="scroll-top" aria-label="Scroll to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6" />
+        </svg></button>
+
+</body>
+
+</html>

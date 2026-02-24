@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boxmar Global Logistics | 25 Years of Trust in International Freight Forwarding</title>
+  <meta name="description"
+    content="Boxmar Global Logistics - Turkey's trusted leader in international freight forwarding, chemical tank containers, food tank shipments. Road, sea, air, rail transport with 25+ years experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+<style id="homepage-fixes">
+/* ══ CSS Variables ══ */
+:root {
+  --white: #ffffff;
+}
+
+/* ══ ROOT FIX: section--dark had no background defined ══ */
+.section--dark {
+  background: #0a1628 !important;
+  color: #ffffff !important;
+}
+.section--dark .section-title {
+  color: #ffffff !important;
+}
+.section--dark .section-label {
+  color: #10b981 !important;
+}
+.section--dark .section-subtitle {
+  color: rgba(255,255,255,0.65) !important;
+}
+.section--dark p,
+.section--dark li {
+  color: rgba(255,255,255,0.75) !important;
+}
+.section--dark h4 {
+  color: #ffffff !important;
+}
+
+/* ══ FIX 1: Reveal animations → always visible ══ */
+.reveal, .reveal-delay-1, .reveal-delay-2, .reveal-delay-3, .reveal-delay-4,
+[class*="reveal"] {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
+
+/* ══ FIX 2: Promise cards in About section ══ */
+.promise-card {
+  background: rgba(255,255,255,0.07) !important;
+  border: 1px solid rgba(255,255,255,0.12) !important;
+  border-radius: 1rem !important;
+  padding: 1.5rem !important;
+}
+.promise-card h4 {
+  color: #ffffff !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  margin: 0.5rem 0 !important;
+}
+.promise-card p {
+  color: rgba(255,255,255,0.68) !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+}
+
+/* ══ FIX 3: Stats numbers — low contrast ══ */
+.stat-number {
+  color: #ffffff !important;
+  font-size: 3rem !important;
+  font-weight: 800 !important;
+  text-shadow: 0 0 20px rgba(16,185,129,0.4) !important;
+}
+.stat-label {
+  color: rgba(255,255,255,0.7) !important;
+  font-size: 0.9rem !important;
+  font-weight: 500 !important;
+}
+.stat-card {
+  background: rgba(255,255,255,0.06) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  border-radius: 1.25rem !important;
+  padding: 2rem 1.5rem !important;
+  text-align: center !important;
+  transition: background 0.3s, transform 0.3s !important;
+}
+.stat-card:hover {
+  background: rgba(16,185,129,0.1) !important;
+  transform: translateY(-4px) !important;
+}
+.stats-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 1.5rem !important;
+}
+@media (max-width: 768px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr) !important; }
+}
+
+/* ══ FIX 4: Testimonials ══ */
+.testimonials-slider {
+  overflow: hidden !important;
+  border-radius: 1.5rem !important;
+  background: #ffffff !important;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.1) !important;
+  position: relative !important;
+}
+.testimonials-track {
+  display: flex !important;
+  transition: transform 0.5s ease !important;
+  width: 100% !important;
+}
+.testimonial-card {
+  min-width: 100% !important;
+  padding: 3rem 3.5rem !important;
+  box-sizing: border-box !important;
+  background: #fff !important;
+  display: block !important;
+}
+.testimonial-quote {
+  font-size: 1.1rem !important;
+  line-height: 1.8 !important;
+  color: #374151 !important;
+  font-style: italic !important;
+  margin-bottom: 1.75rem !important;
+  display: block !important;
+}
+.testimonial-author {
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  color: #0a1628 !important;
+  display: block !important;
+}
+.testimonial-role {
+  font-size: 0.875rem !important;
+  color: #6b7280 !important;
+  display: block !important;
+}
+.testimonial-dots {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
+  margin-top: 1.5rem !important;
+}
+.testimonial-dot {
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 50% !important;
+  background: rgba(255,255,255,0.3) !important;
+  cursor: pointer !important;
+  transition: background 0.3s !important;
+}
+.testimonial-dot.active {
+  background: #10b981 !important;
+  transform: scale(1.3) !important;
+}
+
+/* ══ FIX 5: Bento grid cards on dark bg ══ */
+.bento-card {
+  color: #ffffff !important;
+  background: rgba(255,255,255,0.05) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  border-radius: 1.5rem !important;
+  overflow: hidden !important;
+  position: relative !important;
+  transition: transform 0.3s, box-shadow 0.3s !important;
+}
+.bento-card h3 {
+  color: #ffffff !important;
+}
+.bento-card p {
+  color: rgba(255,255,255,0.7) !important;
+}
+.bento-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.4) !important;
+}
+
+/* ══ FIX 6: WhatsApp button overlap fix ══ */
+.whatsapp-chat-btn {
+  bottom: 100px !important;
+}
+.scroll-top {
+  bottom: 30px !important;
+}
+
+/* ══ FIX 7: section--gray light bg ══ */
+.section--gray {
+  background: #f4f7f9 !important;
+}
+.section--gray .section-title {
+  color: #0a1628 !important;
+}
+.section--gray .section-label {
+  color: #10b981 !important;
+}
+
+/* ══ FIX 8: Mission/Vision cards ══ */
+.mv-card {
+  background: #ffffff !important;
+  border-radius: 1.25rem !important;
+  padding: 2.5rem !important;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07) !important;
+}
+.mv-card-title {
+  color: #0a1628 !important;
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 1rem !important;
+}
+.mv-card-text {
+  color: #374151 !important;
+  line-height: 1.8 !important;
+}
+</style>
+
+</head>
+
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-badge">
+          <span class="dot"></span>
+          <span data-i18n="hero.badge">Celebrating 25 Years of Excellence</span>
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <a href="mailto:info@boxmar.com.tr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg> info@boxmar.com.tr</a>
+        <a href="tel:+908508405381"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+          </svg> +90 850 840 53 81</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo-transparent.png" alt="Boxmar Global Logistics" class="nav-logo-img">
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <div class="nav-dropdown">
+          <a href="#" class="nav-dropdown-toggle" data-i18n="nav.services">Services</a>
+          <div class="nav-dropdown-menu">
+            <a href="services/road.html"><span data-i18n="svc.road">Road Transport</span></a>
+            <a href="services/sea.html"><span data-i18n="svc.sea">Sea Freight</span></a>
+            <a href="services/air.html"><span data-i18n="svc.air">Air Freight</span></a>
+            <a href="services/rail.html"><span data-i18n="svc.rail">Rail Freight</span></a>
+            <a href="services/chemical.html"><span data-i18n="svc.chemical">Chemical Freight</span></a>
+            <a href="services/food.html"><span data-i18n="svc.food">Food Freight</span></a>
+          </div>
+        </div>
+
+        <a href="tracking.html" data-i18n="nav.tracking">Tracking</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="tr">TR</button>
+        </div>
+        <a href="#quote" class="nav-cta" data-i18n="nav.cta">Get Quote</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <a href="about.html" data-i18n="nav.about">About</a>
+    <a href="services/road.html" data-i18n="svc.road">Road Transport</a>
+    <a href="services/sea.html" data-i18n="svc.sea">Sea Freight</a>
+    <a href="services/air.html" data-i18n="svc.air">Air Freight</a>
+    <a href="services/rail.html" data-i18n="svc.rail">Rail Freight</a>
+    <a href="services/chemical.html" data-i18n="svc.chemical">Chemical Freight</a>
+    <a href="services/food.html" data-i18n="svc.food">Food Freight</a>
+    <a href="#quote" data-i18n="nav.quote">Get Quote</a>
+    <a href="tracking.html" data-i18n="nav.tracking">Tracking</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="grid-bg"></div>
+    <div class="particles" id="heroParticles"></div>
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container hero-split">
+      <div class="hero-text-content">
+        <h1 class="hero-title-creative">
+          <span class="gradient-text mask-glow" data-i18n="hero.title.trust">MUTUAL TRUST,<br>MUTUAL SUCCESS</span>
+          <span class="hero-title-sub highlight" data-i18n="hero.title.3">Moving Your World Safely</span>
+        </h1>
+        <p class="hero-desc glass-light-panel" data-i18n="hero.text">Boxmar Global Logistics — Turkey's trusted leader
+          in international freight forwarding, chemical tank containers, and food tank shipments. Over 25 years of
+          mutual trust and global success.</p>
+
+        <div class="hero-buttons">
+          <a href="#quote" class="btn btn-primary btn-glow" data-i18n="hero.btn1">Get Quote in 60 Seconds</a>
+          <a href="#services" class="btn btn-outline-glass" data-i18n="hero.btn2">Explore Our Services</a>
+        </div>
+
+        <div class="hero-stats-glass">
+          <div class="stat-glass-item">
+            <span class="num text-gradient-gold" data-i18n="hero.stat1.num">25+</span>
+            <span class="label" data-i18n="hero.stat1.label">Years Exp.</span>
+          </div>
+          <div class="stat-glass-item">
+            <span class="num text-gradient-teal" data-i18n="hero.stat2.num">500+</span>
+            <span class="label" data-i18n="hero.stat2.label">Happy Clients</span>
+          </div>
+          <div class="stat-glass-item">
+            <span class="num text-gradient-gold" data-i18n="hero.stat3.num">50+</span>
+            <span class="label" data-i18n="hero.stat3.label">Experts</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual-content">
+        <div class="hero-orb-container">
+          <div class="hero-orb"></div>
+          <div class="hero-orb-ring ring-1"></div>
+          <div class="hero-orb-ring ring-2"></div>
+        </div>
+        <div class="hero-float-card card-tl glass">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <div>
+            <strong data-i18n="hero.feat1">Global Reach</strong>
+            <span data-i18n="hero.feat1.desc">120+ Countries</span>
+          </div>
+        </div>
+        <div class="hero-float-card card-br glass">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)" stroke-width="2">
+            <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div>
+            <strong data-i18n="hero.feat2">Reliability</strong>
+            <span data-i18n="hero.feat2.desc">99.9% On-Time</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)"
+          stroke-width="2">
+          <path d="M12 15l-2 5 9-11h-5l2-5-9 11h5z" />
+        </svg> <span data-i18n="trust.1">25 Years Experience</span></div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)"
+          stroke-width="2">
+          <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg> <span data-i18n="trust.2">99.9% On-Time Delivery</span></div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)"
+          stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        </svg> <span data-i18n="trust.3">ADR Certified</span></div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)"
+          stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M9 12l2 2 4-4" />
+        </svg> <span data-i18n="trust.4">ISO 9001 Quality</span></div>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section section--dark" id="services" style="position:relative;overflow:hidden">
+    <div class="grid-bg"></div>
+    <div class="container" style="position:relative;z-index:2">
+      <div class="text-center reveal">
+        <div class="section-label" data-i18n="services.label">What We Offer</div>
+        <h2 class="section-title" data-i18n="services.title">Our Services</h2>
+        <p class="section-subtitle" style="margin:0 auto var(--space-3xl);color:rgba(255,255,255,0.6)"
+          data-i18n="services.subtitle">Comprehensive logistics solutions from road to rail, sea to air, with
+          specialized chemical and food tank container expertise.</p>
+      </div>
+      <div class="bento-grid">
+        <!-- Chemical (Large 2x2) -->
+        <a href="services/chemical.html" class="bento-card large bento-chem reveal reveal-delay-1">
+          <div class="bento-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></div>
+          <svg class="bento-large-visual" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#10b981"
+            stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 2v6.292a4 4 0 00-1.17 2.83L7.5 21h9l-1.33-9.878A4 4 0 0014 8.292V2" />
+            <path d="M8.5 2h7M8.5 6h7" />
+          </svg>
+          <div class="bento-content">
+            <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 2v6.292a4 4 0 00-1.17 2.83L7.5 21h9l-1.33-9.878A4 4 0 0014 8.292V2" />
+                <path d="M8.5 2h7M8.5 6h7" />
+              </svg></div>
+            <h3 data-i18n="svc.chemical">Chemical Freight</h3>
+            <p data-i18n="svc.chemical.desc">Tank container shipments for chemical products. ADR certified, ISO
+              compliant.</p>
+          </div>
+        </a>
+
+        <!-- Sea (Wide 2x1) -->
+        <a href="services/sea.html" class="bento-card wide bento-sea reveal reveal-delay-2">
+          <div class="bento-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></div>
+          <svg class="bento-large-visual" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9"
+            stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 20l.8-2.2A5.2 5.2 0 017.8 14H12m0 0V4l4 3-4 3m0 4h4.2a5.2 5.2 0 015 3.8L22 20" />
+            <path d="M2 21c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1" />
+          </svg>
+          <div class="bento-content">
+            <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 20l.8-2.2A5.2 5.2 0 017.8 14H12m0 0V4l4 3-4 3m0 4h4.2a5.2 5.2 0 015 3.8L22 20" />
+                <path d="M2 21c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1" />
+              </svg></div>
+            <h3 data-i18n="svc.sea">Sea Freight</h3>
+            <p data-i18n="svc.sea.desc">Recognized leaders in ocean shipping with global reach. FCL & LCL services.</p>
+          </div>
+        </a>
+
+        <!-- Road (Normal 1x1) -->
+        <a href="services/road.html" class="bento-card bento-road reveal reveal-delay-3">
+          <div class="bento-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></div>
+          <div class="bento-content">
+            <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 16V6h11v10H1zm12-6h3l3 4v2h-2m-4 0H8m-5 0H1" />
+                <circle cx="6.5" cy="16.5" r="2.5" />
+                <circle cx="17" cy="16.5" r="2.5" />
+              </svg></div>
+            <h3 data-i18n="svc.road" style="font-size:1.2rem;">Road Transport</h3>
+            <p data-i18n="svc.road.desc" style="font-size:0.85rem;">Complete transport solutions.</p>
+          </div>
+        </a>
+
+        <!-- Air (Normal 1x1) -->
+        <a href="services/air.html" class="bento-card bento-air reveal reveal-delay-4">
+          <div class="bento-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></div>
+          <div class="bento-content">
+            <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M21 16v-2l-8-5V3.5a1.5 1.5 0 00-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+              </svg></div>
+            <h3 data-i18n="svc.air" style="font-size:1.2rem;">Air Freight</h3>
+            <p data-i18n="svc.air.desc" style="font-size:0.85rem;">Time-critical solutions.</p>
+          </div>
+        </a>
+
+        <!-- Food (Wide 2x1) -->
+        <a href="services/food.html" class="bento-card wide bento-food reveal reveal-delay-1">
+          <div class="bento-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></div>
+          <svg class="bento-large-visual" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#84cc16"
+            stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a7 7 0 017 7c0 5-7 11-7 11S5 14 5 9a7 7 0 017-7z" />
+            <path d="M9.5 9a2.5 2.5 0 005 0" />
+          </svg>
+          <div class="bento-content">
+            <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a7 7 0 017 7c0 5-7 11-7 11S5 14 5 9a7 7 0 017-7z" />
+                <path d="M9.5 9a2.5 2.5 0 005 0" />
+              </svg></div>
+            <h3 data-i18n="svc.food">Food Freight</h3>
+            <p data-i18n="svc.food.desc">Food-grade tank operations for liquid food. HACCP compliant, temperature
+              controlled.</p>
+          </div>
+        </a>
+
+        <!-- Rail (Wide 2x1) -->
+        <a href="services/rail.html" class="bento-card wide bento-rail reveal reveal-delay-2">
+          <div class="bento-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></div>
+          <svg class="bento-large-visual" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#ef4444"
+            stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="14" rx="2" />
+            <path d="M4 11h16M9 17l-2 4M15 17l2 4M9 3v8M15 3v8" />
+            <circle cx="8" cy="14" r="1" />
+            <circle cx="16" cy="14" r="1" />
+          </svg>
+          <div class="bento-content">
+            <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="3" width="16" height="14" rx="2" />
+                <path d="M4 11h16M9 17l-2 4M15 17l2 4M9 3v8M15 3v8" />
+                <circle cx="8" cy="14" r="1" />
+                <circle cx="16" cy="14" r="1" />
+              </svg></div>
+            <h3 data-i18n="svc.rail">Rail Freight</h3>
+            <p data-i18n="svc.rail.desc">International rail transport connecting major trade corridors. Eco-friendly
+              solutions.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT PREVIEW ===== -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:center">
+        <div class="reveal">
+          <div class="section-label" data-i18n="about.label">Who We Are</div>
+          <h2 class="section-title" data-i18n="about.title">Boxmar Global Logistics</h2>
+          <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;line-height:1.9" data-i18n="about.text">Celebrating
+            its 25th year in international forwarding in Turkey, Boxmar offers a wide range of logistics services. As
+            one of the leading tank operators in Turkey with exceptional service in Bulk Liner, ISO Tank, and Flexi
+            Tank, we transport cargo from the smallest to project shipments with no bounds.</p>
+          <a href="about.html" class="btn btn-primary" style="margin-top:var(--space-lg)" data-i18n="about.btn">More
+            About Us</a>
+        </div>
+        <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-md)">
+          <div class="promise-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.08)">
+            <div class="promise-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="var(--gold-400)" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg></div>
+            <h4 style="color:var(--white)" data-i18n="promise.1.title">Rapid Response</h4>
+            <p style="color:rgba(255,255,255,0.6)" data-i18n="promise.1.text">Insist on rapid response to irregularities
+              to minimize customer complaints and errors.</p>
+          </div>
+          <div class="promise-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.08)">
+            <div class="promise-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="var(--teal-400)" stroke-width="2">
+                <path d="M21.5 2v6h-6M2.5 22v-6h6" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M2.5 16A10 10 0 0118 3.5M21.5 8A10 10 0 016 20.5" />
+              </svg></div>
+            <h4 style="color:var(--white)" data-i18n="promise.2.title">Consistency</h4>
+            <p style="color:rgba(255,255,255,0.6)" data-i18n="promise.2.text">Strive for consistency with freight
+              handling and all other work procedures.</p>
+          </div>
+          <div class="promise-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.08)">
+            <div class="promise-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="var(--gold-400)" stroke-width="2">
+                <path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg></div>
+            <h4 style="color:var(--white)" data-i18n="promise.3.title">Cost-Effective</h4>
+            <p style="color:rgba(255,255,255,0.6)" data-i18n="promise.3.text">Ensure cost-effective, swift, and reliable
+              transportation for all customers.</p>
+          </div>
+          <div class="promise-card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.08)">
+            <div class="promise-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="var(--teal-400)" stroke-width="2">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg></div>
+            <h4 style="color:var(--white)" data-i18n="promise.4.title">Quality Policy</h4>
+            <p style="color:rgba(255,255,255,0.6)" data-i18n="promise.4.text">Implement the quality policy across all
+              personnel and operations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MISSION & VISION ===== -->
+  <section class="section section--gray" id="mission-vision">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" data-i18n="mv.label">Our Purpose</div>
+        <h2 class="section-title" data-i18n="mv.title">Mission & Vision</h2>
+      </div>
+      <div class="grid grid-2 reveal" style="gap:var(--space-2xl);max-width:900px;margin:0 auto">
+        <div class="mv-card" style="border-left:4px solid var(--teal-500)">
+          <div style="margin-bottom:var(--space-md)"><svg width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="var(--teal-400)" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="12" cy="12" r="6" />
+              <circle cx="12" cy="12" r="2" />
+            </svg></div>
+          <h3 data-i18n="mv.mission">Mission Statement</h3>
+          <p data-i18n="mv.mission.text">Boxmar Global Logistics is a full service freight forwarder and customs broker
+            committed to providing the
+            highest levels of service and quality assurance.</p>
+        </div>
+        <div class="mv-card" style="border-left:4px solid var(--gold-500)">
+          <div style="margin-bottom:var(--space-md)"><svg width="36" height="36" viewBox="0 0 24 24" fill="none"
+              stroke="var(--gold-400)" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+              <path d="M11 8v6M8 11h6" />
+            </svg></div>
+          <h3 data-i18n="mv.vision">Vision Statement</h3>
+          <p data-i18n="mv.vision.text">To be the best customer service team in our profession. To develop and maintain
+            a first-class
+            infrastructure to ensure employee satisfaction, which drives customer loyalty, leading to sustained profit
+            growth and improved company value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="section section--dark stats-section">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:var(--space-3xl)">
+        <div class="section-label" data-i18n="stats.label">Our Numbers</div>
+        <h2 class="section-title" data-i18n="stats.title">Proven Track Record</h2>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)"
+              stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke-linecap="round" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+            </svg></div>
+          <div class="stat-number" data-count="50" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stat.1.label">Team Members</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)"
+              stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
+            </svg></div>
+          <div class="stat-number" data-count="25" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stat.2.label">Years Experience</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)"
+              stroke-width="2">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z" />
+            </svg></div>
+          <div class="stat-number" data-count="500" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stat.3.label">Satisfied Clients</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold-400)"
+              stroke-width="2">
+              <rect x="1" y="6" width="22" height="16" rx="2" />
+              <path d="M1 10h22M6 6V2M18 6V2" stroke-linecap="round" />
+            </svg></div>
+          <div class="stat-number" data-count="10000" data-suffix=" m²">0</div>
+          <div class="stat-label" data-i18n="stat.4.label">Sq. Meters Warehouse</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" data-i18n="testimonials.label">What They Say</div>
+        <h2 class="section-title" data-i18n="testimonials.title">Client Testimonials</h2>
+      </div>
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div style="font-size:3rem;opacity:0.15;margin-bottom:var(--space-md)">❝</div>
+            <p class="testimonial-quote" data-i18n="testi.m1">"Boxmar has been our trusted partner for chemical tank
+              shipments for over 10 years. Their expertise in handling hazardous materials and their on-time delivery
+              record is exceptional."</p>
+            <div class="testimonial-author">Mehmet Yılmaz</div>
+            <div class="testimonial-role" data-i18n="testi.r1">Logistics Director, ChemTurk Industries</div>
+          </div>
+          <div class="testimonial-card">
+            <div style="font-size:3rem;opacity:0.15;margin-bottom:var(--space-md)">❝</div>
+            <p class="testimonial-quote" data-i18n="testi.m2">"We switched to Boxmar for our olive oil exports to Europe
+              and the results have been outstanding. Their Flexi Tank solutions saved us 18% on shipping costs."</p>
+            <div class="testimonial-author">Elena Papadopoulos</div>
+            <div class="testimonial-role" data-i18n="testi.r2">Export Manager, Mediterranean Foods Co.</div>
+          </div>
+          <div class="testimonial-card">
+            <div style="font-size:3rem;opacity:0.15;margin-bottom:var(--space-md)">❝</div>
+            <p class="testimonial-quote" data-i18n="testi.m3">"The multi-modal solutions from Boxmar combining sea and
+              rail freight have significantly shortened our transit times to Central Asia. Professional team, reliable
+              service."</p>
+            <div class="testimonial-author">Ahmed Al-Rashid</div>
+            <div class="testimonial-role" data-i18n="testi.r3">Supply Chain Manager, Gulf Petrochemicals</div>
+          </div>
+          <div class="testimonial-card">
+            <div style="font-size:3rem;opacity:0.15;margin-bottom:var(--space-md)">❝</div>
+            <p class="testimonial-quote" data-i18n="testi.m4">"Boxmar's rapid response and dedicated customer service
+              team have made them an indispensable partner for our European distribution network. Highly recommended."
+            </p>
+            <div class="testimonial-author">Hans Weber</div>
+            <div class="testimonial-role" data-i18n="testi.r4">Operations Lead, Deutsche Logistics GmbH</div>
+          </div>
+        </div>
+        <div class="testimonial-dots">
+          <div class="testimonial-dot active"></div>
+          <div class="testimonial-dot"></div>
+          <div class="testimonial-dot"></div>
+          <div class="testimonial-dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section--gray" id="faq">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="section-label" data-i18n="faq.label">Questions & Answers</div>
+        <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+      </div>
+      <div style="max-width:750px;margin:0 auto">
+        <div class="faq-item reveal">
+          <button class="faq-question">
+            <span data-i18n="faq.q1">What Does 3rd Party Billing Mean?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq.a1">If you are sending a commercial shipment with a commercial
+              value but the cost of sending the shipment is being paid by someone else other than the shipper or
+              receiver, this is called 3rd party billing.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal reveal-delay-1">
+          <button class="faq-question">
+            <span data-i18n="faq.q2">What is CMR?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq.a2">CMR Convention is a United Nations convention that relates
+              to various legal issues concerning transportation of cargo by road. The IRU developed a standard CMR
+              waybill prepared in three languages.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal reveal-delay-2">
+          <button class="faq-question">
+            <span data-i18n="faq.q3">What is Cross Trade?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq.a3">This is when cargo is moved between a point of origin and a
+              destination without it entering the country where the shipper is registered.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal reveal-delay-3">
+          <button class="faq-question">
+            <span data-i18n="faq.q4">What is a freight forwarder?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq.a4">Freight forwarding is a service used by companies that deal
+              in international or multi-national import and export. The freight forwarder acts as an intermediary
+              between the client and various transportation services.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal reveal-delay-4">
+          <button class="faq-question">
+            <span data-i18n="faq.q5">Why are shipping rates so changeable?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq.a5">Market demand, bunker fuel costs, and terminal costs all
+              contribute to rate fluctuations. Rates vary between slow season (December-April) and peak season
+              (May-November).</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE FORM ===== -->
+  <section class="section section--dark" id="quote">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:var(--space-3xl)">
+        <div class="section-label" data-i18n="quote.label">Get a Quotation</div>
+        <h2 class="section-title" data-i18n="quote.title">Request a Free Quote</h2>
+      </div>
+      <form class="quote-form quote-form-wrapper reveal">
+        <div class="form-steps">
+          <div class="form-step active"><span class="form-step-num">1</span> <span data-i18n="quote.step1">Cargo
+              Info</span></div>
+          <div class="form-step"><span class="form-step-num">2</span> <span data-i18n="quote.step2">Details</span></div>
+          <div class="form-step"><span class="form-step-num">3</span> <span data-i18n="nav.contact">Contact</span></div>
+        </div>
+        <!-- Step 1 -->
+        <div class="form-panel active">
+          <div class="form-group">
+            <label data-i18n="quote.cargo_type">Type of Cargo</label>
+            <select class="form-control">
+              <option value="" data-i18n="quote.select">Select...</option>
+              <option value="general">General Cargo</option>
+              <option value="chemical">Chemical / Hazardous</option>
+              <option value="food">Food / Liquid Food</option>
+              <option value="project">Project Cargo</option>
+              <option value="bulk">Bulk Cargo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="quote.transport_type">Type of Transportation</label>
+            <select class="form-control">
+              <option value="" data-i18n="quote.select">Select...</option>
+              <option value="road">Road Transport</option>
+              <option value="sea">Sea Freight (FCL)</option>
+              <option value="sea-lcl">Sea Freight (LCL)</option>
+              <option value="air">Air Freight</option>
+              <option value="rail">Rail Freight</option>
+              <option value="multimodal">Multimodal</option>
+            </select>
+          </div>
+          <div class="form-nav">
+            <span></span>
+            <button type="button" class="btn btn-primary" data-next data-i18n="quote.next">Next Step</button>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="form-panel">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="quote.origin">Origin City</label>
+              <input type="text" class="form-control" placeholder="e.g. Istanbul">
+            </div>
+            <div class="form-group">
+              <label data-i18n="quote.destination">Destination City</label>
+              <input type="text" class="form-control" placeholder="e.g. Hamburg">
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="quote.weight">Weight (kg)</label>
+            <input type="text" class="form-control" placeholder="e.g. 5000">
+          </div>
+          <div class="form-group">
+            <label data-i18n="quote.notes">Additional Notes</label>
+            <textarea class="form-control" placeholder="Tank requirements, special handling, etc."></textarea>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn-dark" data-prev data-i18n="quote.prev">Previous</button>
+            <button type="button" class="btn btn-primary" data-next data-i18n="quote.next">Next Step</button>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="form-panel">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="quote.name">Full Name</label>
+              <input type="text" class="form-control" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label data-i18n="quote.company">Company Name</label>
+              <input type="text" class="form-control" placeholder="Your company">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="quote.email">Email Address</label>
+              <input type="email" class="form-control" placeholder="you@company.com">
+            </div>
+            <div class="form-group">
+              <label data-i18n="quote.phone">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+90 ...">
+            </div>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn-dark" data-prev data-i18n="quote.prev">Previous</button>
+            <button type="submit" class="btn btn-primary" data-i18n="quote.submit">Submit Quote Request</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="container reveal">
+      <h2 data-i18n="cta.title">Let Us Help You Find a Solution That Meets Your Needs</h2>
+      <p data-i18n="cta.text">Our team of experts is ready to provide customized logistics solutions for your business.
+      </p>
+      <a href="contact.html" class="btn btn-primary" data-i18n="cta.btn">Contact Us Now</a>
+      <div class="cta-phone"><span data-i18n="cta.phone">Or Call</span> <a href="tel:+908508405381"
+          style="color:var(--gold-400)">+90 850 840 53 81</a></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="nav-logo" style="margin-bottom:var(--space-md)">
+            <img src="assets/logo-transparent.png" alt="Boxmar Global Logistics" class="nav-logo-img">
+          </a>
+          <p data-i18n="footer.about">Boxmar Global Logistics provides comprehensive freight forwarding and logistics
+            solutions with 25+ years of industry expertise across Turkey and beyond.</p>
+          <div class="footer-social">
+            <a href="#" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg></a>
+            <a href="#" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg></a>
+            <a href="#" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+              </svg></a>
+            <a href="#" title="X / Twitter" aria-label="X / Twitter"><svg viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.26 5.632 5.904-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.services">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services/road.html" data-i18n="svc.road">Road Transport</a></li>
+            <li><a href="services/sea.html" data-i18n="svc.sea">Sea Freight</a></li>
+            <li><a href="services/air.html" data-i18n="svc.air">Air Freight</a></li>
+            <li><a href="services/rail.html" data-i18n="svc.rail">Rail Freight</a></li>
+            <li><a href="services/chemical.html" data-i18n="svc.chemical">Chemical Freight</a></li>
+            <li><a href="services/food.html" data-i18n="svc.food">Food Freight</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.company">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" data-i18n="footer.about_link">About Us</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="tracking.html" data-i18n="nav.tracking">Tracking</a></li>
+            <li><a href="#" data-i18n="footer.privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contact">Contact Info</h4>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <div>Muratreis Mah. Payanda Sk.<br>Çelik İş Hanı No:9 İç Kapı No:1<br>Üsküdar, İstanbul / Turkey</div>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+            <div><a href="tel:+908508405381">+90 850 840 53 81</a></div>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal-400)" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <div><a href="mailto:info@boxmar.com.tr">info@boxmar.com.tr</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Boxmar Global Logistics. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/908508405381" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+    </svg>
+  </a>
+
+  <!-- ===== CHAT BOX ===== -->
+  <div class="chatbox" id="chatbox">
+    <div class="chatbox-header" onclick="document.getElementById('chatbox').classList.toggle('open')">
+      <span>💬 Chat with Boxmar</span>
+      <span class="chatbox-close">×</span>
+    </div>
+    <div class="chatbox-body">
+      <div class="chatbox-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          <div class="chat-bubble">Hello! 👋 Welcome to Boxmar Global Logistics. How can we help you today?</div>
+        </div>
+        <div class="chat-msg bot">
+          <div class="chat-bubble">Choose a topic or type your question:</div>
+        </div>
+        <div class="chat-quick-replies">
+          <button class="chat-quick" onclick="chatReply('quote')">📋 Get a Quote</button>
+          <button class="chat-quick" onclick="chatReply('services')">🚛 Our Services</button>
+          <button class="chat-quick" onclick="chatReply('tracking')">📍 Track Shipment</button>
+          <button class="chat-quick" onclick="chatReply('contact')">📞 Contact Info</button>
+        </div>
+      </div>
+      <div class="chatbox-input">
+        <input type="text" placeholder="Type a message..." id="chatInput"
+          onkeypress="if(event.key==='Enter')sendChat()">
+        <button onclick="sendChat()">➤</button>
+      </div>
+    </div>
+  </div>
+  <button class="chatbox-trigger" id="chatTrigger"
+    onclick="document.getElementById('chatbox').classList.add('open');this.style.display='none'">
+    <span>💬</span>
+    <span data-i18n="float.chat">Chat</span>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Chat box logic
+    function chatReply(topic) {
+      const msgs = document.getElementById('chatMessages');
+      const replies = {
+        quote: "To get a free quote, please fill out our <a href='#quote' style='color:var(--teal-400)'>quote form</a> or call us at <strong>+90 850 840 53 81</strong>. We'll respond within 1 hour!",
+        services: "We offer 6 core services:<br>🚛 Road Transport<br>🚢 Sea Freight (FCL & LCL)<br>✈️ Air Freight<br>🚂 Rail Freight<br>⚗️ Chemical Tank Containers<br>🍶 Food Tank Operations<br><br>Which service interests you?",
+        tracking: "To track your shipment, visit our <a href='tracking.html' style='color:var(--teal-400)'>tracking page</a> and enter your tracking number. For urgent tracking, call <strong>+90 850 840 53 81</strong>.",
+        contact: "📍 Muratreis Mah. Payanda Sk. Çelik İş Hanı No:9, Üsküdar, İstanbul<br>📞 <a href='tel:+908508405381' style='color:var(--teal-400)'>+90 850 840 53 81</a><br>✉️ <a href='mailto:info@boxmar.com.tr' style='color:var(--teal-400)'>info@boxmar.com.tr</a>"
+      };
+      // Remove quick replies
+      const qr = msgs.querySelector('.chat-quick-replies');
+      if (qr) qr.remove();
+      // Add user msg
+      const topicNames = { quote: 'Get a Quote', services: 'Our Services', tracking: 'Track Shipment', contact: 'Contact Info' };
+      msgs.innerHTML += '<div class="chat-msg user"><div class="chat-bubble">' + topicNames[topic] + '</div></div>';
+      // Add bot reply
+      setTimeout(() => {
+        msgs.innerHTML += '<div class="chat-msg bot"><div class="chat-bubble">' + replies[topic] + '</div></div>';
+        msgs.scrollTop = msgs.scrollHeight;
+      }, 500);
+    }
+    function sendChat() {
+      const input = document.getElementById('chatInput');
+      const msgs = document.getElementById('chatMessages');
+      if (!input.value.trim()) return;
+      msgs.innerHTML += '<div class="chat-msg user"><div class="chat-bubble">' + input.value + '</div></div>';
+      input.value = '';
+      setTimeout(() => {
+        msgs.innerHTML += '<div class="chat-msg bot"><div class="chat-bubble">Thank you for your message! A Boxmar representative will respond shortly. For immediate assistance, call <strong>+90 850 840 53 81</strong> or <a href="https://wa.me/908508405381" target="_blank" style="color:var(--teal-400)">WhatsApp us</a>.</div></div>';
+        msgs.scrollTop = msgs.scrollHeight;
+      }, 800);
+    }
+  </script>
+  <script>
+    // Particle generator for hero
+    (function () {
+      const c = document.getElementById('heroParticles');
+      if (!c) return;
+      for (let i = 0; i < 30; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        p.style.left = Math.random() * 100 + '%';
+        p.style.animationDuration = (6 + Math.random() * 10) + 's';
+        p.style.animationDelay = (Math.random() * 8) + 's';
+        p.style.width = p.style.height = (2 + Math.random() * 4) + 'px';
+        c.appendChild(p);
+      }
+    })();
+  </script>
+  <button class="scroll-top" aria-label="Scroll to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6" />
+    </svg></button>
+
+
+  <script id="homepage-fix-js">
+    // ── Testimonials auto-slider ───────────────────────────────────────────────
+    (function () {
+      document.addEventListener('DOMContentLoaded', function () {
+        const track = document.querySelector('.testimonials-track');
+        const dots = document.querySelectorAll('.testimonial-dot');
+        const cards = document.querySelectorAll('.testimonial-card');
+        if (!track || !cards.length) return;
+
+        let current = 0;
+        function goTo(i) {
+          current = i;
+          track.style.transform = 'translateX(-' + (100 * i) + '%)';
+          dots.forEach((d, j) => d.classList.toggle('active', j === i));
+        }
+
+        dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+        setInterval(() => goTo((current + 1) % cards.length), 5000);
+      });
+    })();
+
+    // ── Stat counter animation ─────────────────────────────────────────────────
+    (function () {
+      document.addEventListener('DOMContentLoaded', function () {
+        const stats = document.querySelectorAll('.stat-number[data-count]');
+        if (!stats.length) return;
+
+        function runCounter(el) {
+          const target = +el.dataset.count;
+          const suffix = el.dataset.suffix || '';
+          const duration = 1600;
+          const steps = 50;
+          let current = 0;
+          const inc = target / steps;
+          el.textContent = '0' + suffix;
+          const t = setInterval(() => {
+            current = Math.min(current + inc, target);
+            el.textContent = Math.floor(current).toLocaleString() + suffix;
+            if (current >= target) clearInterval(t);
+          }, duration / steps);
+        }
+
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              runCounter(e.target);
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.5 });
+
+        stats.forEach(s => io.observe(s));
+      });
+    })();
+
+    // ── Remove any external ScrollReveal interference ─────────────────────────
+    (function () {
+      document.addEventListener('DOMContentLoaded', function () {
+        // Force all reveal elements visible in case ScrollReveal set opacity:0
+        document.querySelectorAll('[class*="reveal"]').forEach(function (el) {
+          el.style.opacity = '1';
+          el.style.transform = 'none';
+          el.style.visibility = 'visible';
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
